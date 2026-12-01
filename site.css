@@ -353,6 +353,20 @@ html:not(.js) .menu { display: none; }
 .site-footer a { display: inline-block; padding-block: 0.6rem; color: var(--paper); text-decoration: none; }
 .site-footer a:hover { text-decoration: underline; text-underline-offset: 0.28em; }
 
+/* Touch targets. Links that stand on their own line get extra height so
+   each one is at least 24px tall to tap (WCAG 2.2 target size).
+   Links inside sentences are left alone, as the guideline allows. */
+.wordmark { padding-block: 0.75rem; }
+.think__body .link, .story .link, .rows__what .link, .journal__lead a, .pieces a { display: inline-block; padding-block: 0.3rem; }
+.pieces h3, .journal__lead h3 { margin-block: -0.3rem; }
+
+/* Short phones: keep all seven menu items on one screen */
+@media (max-width: 40rem) and (max-height: 760px) {
+  .menu { padding-top: calc(var(--header-h) + 1rem); gap: 1.5rem; }
+  .menu__note { display: none; }
+  .menu__link { padding-block: 0.7rem; }
+}
+
 /* 11 Motion ---------------------------------------------------------------- */
 /* Nothing moves on its own. Transitions answer hover, focus and the menu. */
 @media (prefers-reduced-motion: reduce) {
