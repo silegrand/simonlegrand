@@ -5,14 +5,14 @@
 
   <!--
     Sitemap for https://www.simonlegrand.co.uk
-    Last updated: 2026-11-16
+    Last updated: 2026-12-01
     Single-page site. Section anchors (#building, #record etc.) are
     omitted because search engines treat fragments as the homepage.
   -->
 
   <url>
     <loc>https://www.simonlegrand.co.uk/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <image:image>
       <image:loc>https://www.simonlegrand.co.uk/simon-legrand-1003.webp</image:loc>
     </image:image>
@@ -23,12 +23,12 @@
 
   <url>
     <loc>https://www.simonlegrand.co.uk/Simon_Legrand_CV.pdf</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
 
   <url>
     <loc>https://www.simonlegrand.co.uk/llms.txt</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
 
 </urlset>
