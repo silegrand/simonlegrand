@@ -287,6 +287,15 @@ html:not(.js) .menu { display: none; }
   .record__group .rows { grid-column: 3 / -1; }
 }
 
+/* Research and policy. Uses the Record ledger, with a qualifying note under
+   a label and a hairline above so it reads apart from the Record that follows */
+.record__label small { display: block; margin-top: 0.35rem; font-size: var(--t-meta); color: var(--graphite); }
+.research__more { margin-top: 1.5rem; }
+/* The Risk-Avert story leads the section; a full rule closes it off from the list below */
+.research__lead { border-bottom-color: var(--ink); }
+.research + .section { border-top: 1px solid var(--rule); }
+@media (min-width: 56rem) { .research__more { margin-left: calc((100% + var(--col-gap)) / 6); } }
+
 /* Idea Observatory: each question is marked against the two themes it crosses */
 .cross { margin-top: 0; width: 100%; border-collapse: collapse; }
 .cross th, .cross td { padding: 0.9rem 0.5rem; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: middle; font-weight: 400; }
